@@ -103,13 +103,13 @@ The book's option results cover 2000 to 2022. Ours will cover only the dates in 
 | ICE yearly position files | Weekly Brent trader positions, January 2011 to November 2026 | Free | Used |
 | Yahoo Finance | Dollar index, XOP and SPY; front WTI, heating oil and RBOB from 2000; front Brent from July 2007 | Free | Used |
 | Databento | All CME futures and options on futures, June 2010 to now | $125 sign-up credit, expires after 6 months | Read its documentation only; cost of our data not known |
-| LSEG | Full curves, implied volatilities | Your subscription | Kept on your Mac; not in these files |
+| LSEG | Full curves, implied volatilities | Your subscription | Used; saved in `data/` |
 
 No free source was found for the WTI curve beyond contract 4 before June 2010, or for WTI option prices before June 2010.
 
 ## LSEG download scripts
 
-These build the LSEG files above in `data/`. They need LSEG Workspace open and signed in on the same computer, the `lseg-data` package, and an app key in the macOS Keychain under the service name `lseg-app-key`. The key is read when a script runs and is never saved.
+These rebuild the LSEG files in `data/`, which are already included. They need LSEG Workspace open and signed in on the same computer, the `lseg-data` package, and an app key in the macOS Keychain under the service name `lseg-app-key`. The key is read when a script runs and is never saved.
 
 | Script | Writes |
 |---|---|
@@ -120,4 +120,4 @@ These build the LSEG files above in `data/`. They need LSEG Workspace open and s
 | `lseg_volumes.py` | `oil_volumes.csv` |
 | `lseg_straddles.py` | Option prices for `ch09_straddles_lseg.ipynb` |
 
-LSEG data is licensed, so `data/` is left out of this repository. The notebooks here show results from free data only.
+The LSEG files these scripts write are included in `data/`, and the notebooks show results from them. **LSEG data is licensed: keep this repository private.**
