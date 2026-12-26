@@ -1,0 +1,12 @@
+# Data: LSEG files are licensed and must not be committed. Free data downloads again when needed.
+data/
+*.csv
+*.pkl
+backup*/
+*.pdf
+.env*
+*.key
+*.pem
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
